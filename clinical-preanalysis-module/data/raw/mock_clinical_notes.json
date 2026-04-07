@@ -1,0 +1,62 @@
+[
+    {
+        "note_id": "NOTE_001",
+        "patient": {
+            "patient_id": "P_1001",
+            "age": 25,
+            "gender": "F",
+            "dob": "2001-05-14"
+        },
+        "date_of_visit": "2026-04-07",
+        "raw_text": "Patient presents with severe joint hypermobility, chronic musculoskeletal pain, and highly elastic skin. Reports a history of frequent joint dislocations. Suspected Ehlers-Danlos Syndrome (EDS). Recommend genetic testing and physical therapy.",
+        "specialty": "Genetics"
+    },
+    {
+        "note_id": "NOTE_002",
+        "patient": {
+            "patient_id": "P_1002",
+            "age": 12,
+            "gender": "M",
+            "dob": "2014-08-22"
+        },
+        "date_of_visit": "2026-03-15",
+        "raw_text": "12-year-old male with persistent chronic cough, frequent lung infections, and wheezing. Family history of Cystic Fibrosis. Ordered a sweat chloride test. Prescribed inhaled antibiotics and chest physical therapy.",
+        "specialty": "Pulmonology"
+    },
+    {
+        "note_id": "NOTE_003",
+        "patient": {
+            "patient_id": "P_1003",
+            "age": 45,
+            "gender": "M",
+            "dob": "1981-11-03"
+        },
+        "date_of_visit": "2026-04-01",
+        "raw_text": "Patient comes in complaining of lower right abdominal pain. CT scan reveals a ruptured ovarian cyst. Scheduled for immediate laparoscopic surgery.",
+        "specialty": "General Medicine"
+    },
+    {
+        "note_id": "NOTE_004",
+        "patient": {
+            "patient_id": "P_1004",
+            "age": 30,
+            "gender": "F",
+            "dob": "1996-01-10"
+        },
+        "date_of_visit": "2026-04-05",
+        "raw_text": "Patient with suspected metabolic disorder. Lab results indicate severe morning hypoglycemia, but the patient simultaneously presents with extreme chronic hyperglycemia. Requires continuous glucose monitoring.",
+        "specialty": "Endocrinology"
+    },
+    {
+        "note_id": "NOTE_005",
+        "patient": {
+            "patient_id": "P_1005",
+            "age": 5,
+            "gender": "M",
+            "dob": "2021-02-15"
+        },
+        "date_of_visit": "2026-04-06",
+        "raw_text": "Pediatric patient presenting for follow-up on congenital heart defect. Patient underwent open heart surgery for VSD repair in 2018. Currently experiencing mild palpitations.",
+        "specialty": "Cardiology"
+    }
+]
